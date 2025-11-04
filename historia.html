@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>História - Recursos para Professores Daltônicos</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header header-small">
+        <div class="container">
+            <div class="header-nav">
+                <a href="index.html" class="back-button">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M19 12H5M12 19l-7-7 7-7"></path>
+                    </svg>
+                    Voltar para Matérias
+                </a>
+                <h1 class="page-title">História</h1>
+            </div>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="container">
+            <div class="search-section search-section-small">
+                <input 
+                    type="text" 
+                    id="imageSearch" 
+                    class="search-input" 
+                    placeholder="Buscar imagens de história..."
+                    aria-label="Buscar imagens de história"
+                >
+                <button class="search-button" aria-label="Buscar">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <path d="m21 21-4.35-4.35"></path>
+                    </svg>
+                </button>
+            </div>
+
+            <div class="filter-section">
+                <button class="filter-button active" data-filter="all">Todos</button>
+                <button class="filter-button" data-filter="brasil">Brasil</button>
+                <button class="filter-button" data-filter="mundial">Mundial</button>
+                <button class="filter-button" data-filter="linhas-tempo">Linhas do Tempo</button>
+                <button class="filter-button" data-filter="mapas">Mapas Históricos</button>
+            </div>
+
+            <div class="masonry-grid" id="masonryGrid" data-subject="historia">
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Recursos para Professores Daltônicos. Projetado para acessibilidade.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

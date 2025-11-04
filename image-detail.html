@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalhes da Imagem</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header header-small">
+        <div class="container">
+            <div class="header-nav">
+                <a href="javascript:history.back()" class="back-button">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M19 12H5M12 19l-7-7 7-7"></path>
+                    </svg>
+                    Voltar
+                </a>
+                <h1 class="page-title" id="image-page-title">Detalhes da Imagem</h1>
+            </div>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="container">
+            <div class="image-detail-container" id="image-detail-container">
+                <div class="image-container-left">
+                    <img id="detail-image" src="" alt="Imagem em tamanho grande" class="detail-image-view">
+                </div>
+                <div class="info-container-right">
+                    <h2 id="detail-title" class="image-detail-title">Carregando...</h2>
+                    
+                    <div class="filter-wrapper">
+                        <label for="image-filter-select" class="filter-label">Ver versão:</label>
+                        <select id="image-filter-select" class="filter-select">
+                            <option value="normal" selected>Foto Normal</option>
+                            <option value="coloradd">ColorAdd</option>
+                            <option value="preto">Preto e Branco</option>
+                        </select>
+                    </div>
+
+                    <button id="download-button" class="download-btn">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="margin-right: 8px;">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                            <polyline points="7 10 12 15 17 10"></polyline>
+                            <line x1="12" y1="15" x2="12" y2="3"></line>
+                        </svg>
+                        Baixar Imagem
+                    </button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Recursos para Professores Daltônicos. Projetado para acessibilidade.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

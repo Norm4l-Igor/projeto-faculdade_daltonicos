@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recursos para Professores Daltônicos</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <!-- Translated to Brazilian Portuguese -->
+            <h1 class="logo">Recursos para Professores Daltônicos</h1>
+            <p class="tagline">Materiais Educacionais Acessíveis para Educadores Daltônicos</p>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="container">
+            <div class="search-section">
+                <input 
+                    type="text" 
+                    id="searchInput" 
+                    class="search-input" 
+                    placeholder="Buscar matérias, tópicos ou recursos..."
+                    aria-label="Buscar recursos"
+                >
+                <button class="search-button" aria-label="Buscar">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <path d="m21 21-4.35-4.35"></path>
+                    </svg>
+                </button>
+            </div>
+
+            <section class="subjects-section">
+                <!-- Translated section title -->
+                <h2 class="section-title">Navegar por Matéria</h2>
+                <div class="subjects-grid" id="subjectsGrid">
+                    <!-- Updated all subjects to Portuguese with correct links -->
+                    <a href="matematica.html" class="subject-card" data-subject="matematica">
+                        <div class="subject-icon">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M3 3h18v18H3z"></path>
+                                <path d="M8 12h8M12 8v8"></path>
+                            </svg>
+                        </div>
+                        <h3 class="subject-title">Matemática</h3>
+                        <p class="subject-description">Diagramas matemáticos, gráficos e recursos visuais acessíveis</p>
+                        <span class="subject-count">240+ imagens</span>
+                    </a>
+
+                    <a href="ciencias.html" class="subject-card" data-subject="ciencias">
+                        <div class="subject-icon">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M6 2v6h10l-4 8h6l-8 6 2-8H6l4-12z"></path>
+                            </svg>
+                        </div>
+                        <h3 class="subject-title">Ciências</h3>
+                        <p class="subject-description">Diagramas de laboratório, experimentos e ilustrações científicas</p>
+                        <span class="subject-count">180+ imagens</span>
+                    </a>
+
+                    <a href="historia.html" class="subject-card" data-subject="historia">
+                        <div class="subject-icon">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <polyline points="12 6 12 12 16 14"></polyline>
+                            </svg>
+                        </div>
+                        <h3 class="subject-title">História</h3>
+                        <p class="subject-description">Linhas do tempo, mapas e recursos visuais históricos</p>
+                        <span class="subject-count">150+ imagens</span>
+                    </a>
+
+                    <a href="geografia.html" class="subject-card" data-subject="geografia">
+                        <div class="subject-icon">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                            </svg>
+                        </div>
+                        <h3 class="subject-title">Geografia</h3>
+                        <p class="subject-description">Mapas acessíveis, terrenos e dados geográficos</p>
+                        <span class="subject-count">200+ imagens</span>
+                    </a>
+
+                    <a href="biologia.html" class="subject-card" data-subject="biologia">
+                        <div class="subject-icon">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 2a10 10 0 0 0-9.95 9h11.64L9.74 7.05a1 1 0 0 1 1.41-1.41l5.66 5.65a1 1 0 0 1 0 1.42l-5.66 5.65a1 1 0 0 1-1.41 0 1 1 0 0 1 0-1.41L13.69 13H2.05A10 10 0 1 0 12 2z"></path>
+                            </svg>
+                        </div>
+                        <h3 class="subject-title">Biologia</h3>
+                        <p class="subject-description">Diagramas celulares, anatomia e processos biológicos</p>
+                        <span class="subject-count">220+ imagens</span>
+                    </a>
+
+                    <a href="quimica.html" class="subject-card" data-subject="quimica">
+                        <div class="subject-icon">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M9 3h6l-3 7 6 11H6l6-11-3-7z"></path>
+                            </svg>
+                        </div>
+                        <h3 class="subject-title">Química</h3>
+                        <p class="subject-description">Estruturas moleculares, reações e equipamentos de laboratório</p>
+                        <span class="subject-count">160+ imagens</span>
+                    </a>
+
+                    <a href="fisica.html" class="subject-card" data-subject="fisica">
+                        <div class="subject-icon">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="3"></circle>
+                                <path d="M12 1v6m0 6v6M4.22 4.22l4.24 4.24m5.08 5.08l4.24 4.24M1 12h6m6 0h6M4.22 19.78l4.24-4.24m5.08-5.08l4.24-4.24"></path>
+                            </svg>
+                        </div>
+                        <h3 class="subject-title">Física</h3>
+                        <p class="subject-description">Diagramas de força, circuitos e conceitos de física</p>
+                        <span class="subject-count">190+ imagens</span>
+                    </a>
+
+                    <a href="lingua-portuguesa.html" class="subject-card" data-subject="lingua-portuguesa">
+                        <div class="subject-icon">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                                <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+                            </svg>
+                        </div>
+                        <h3 class="subject-title">Língua Portuguesa</h3>
+                        <p class="subject-description">Gráficos de gramática, literatura e recursos de escrita</p>
+                        <span class="subject-count">130+ imagens</span>
+                    </a>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <!-- Translated footer -->
+            <p>&copy; 2025 Recursos para Professores Daltônicos. Projetado para acessibilidade.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
